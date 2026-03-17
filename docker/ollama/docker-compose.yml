@@ -1,0 +1,22 @@
+services:
+  ollama:
+    container_name: dev-tech-ollama
+    image: ollama/ollama
+    restart: always
+    ports:
+      - "11434:11434"
+    volumes:
+      - "./ollama:/root/.ollama"
+
+  # ollama-init:
+  #   image: curlimages/curl:latest
+  #   depends_on:
+  #     - ollama
+  #   restart: "no"
+  #   command: >
+  #     sh -c "
+  #     echo 'Đang chờ Ollama server khởi động...' &&
+  #     sleep 10 &&
+  #     curl -X POST http://ollama:11434/api/pull -d '{\"name\": \"llama3.2\"}' &&
+  #     echo 'Tải model hoàn tất!'
+  #     "

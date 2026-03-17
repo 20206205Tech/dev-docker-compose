@@ -1,0 +1,8 @@
+services:
+  qstash:
+    container_name: dev-tech-qstash
+    image: public.ecr.aws/upstash/qstash:latest
+    restart: always
+    ports:
+      - "8080:8080"
+    command: qstash dev
