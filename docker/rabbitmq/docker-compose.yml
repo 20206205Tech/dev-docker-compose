@@ -15,7 +15,7 @@ services:
     #   - rabbitmq_data:/var/lib/rabbitmq
     #   # Lưu trữ log (tùy chọn)
     #   - rabbitmq_logs:/var/log/rabbitmq
-    # restart: always
+    restart: always
 #     restart: unless-stopped
 
 # volumes:
