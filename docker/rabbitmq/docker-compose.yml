@@ -2,6 +2,8 @@ services:
   rabbitmq:
     image: rabbitmq:4.0-management
     container_name: dev-tech-rabbitmq
+    # restart: always
+    # restart: unless-stopped
     ports:
       # Port chính để ứng dụng kết nối (AMQP)
       - "5672:5672"
@@ -15,8 +17,6 @@ services:
     #   - rabbitmq_data:/var/lib/rabbitmq
     #   # Lưu trữ log (tùy chọn)
     #   - rabbitmq_logs:/var/log/rabbitmq
-    restart: always
-#     restart: unless-stopped
 
 # volumes:
 #   rabbitmq_data:

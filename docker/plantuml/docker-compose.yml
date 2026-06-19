@@ -1,0 +1,10 @@
+services:
+  plantuml:
+    container_name: dev-tech-plantuml
+    image: 'plantuml/plantuml-server:tomcat'
+    restart: always
+    ports:
+      - '8080:8080'
+
+
+      
